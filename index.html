@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Битва Куриных Боссов - Учебный проект</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <div id="menuScreen" class="screen active">
+            <h1>БИТВА КУРИНЫХ БОССОВ</h1>
+            <h2>Тёмные vs Светлые</h2>
+            <div class="instructions">
+                <p>Две могущественные курицы сошлись в битве!</p>
+                <p>Чёрный Босс (слева) vs Белый Босс (справа)</p>
+                <p>Их миньоны сражаются вместе с ними</p>
+                <p>Следите за здоровьем боссов</p>
+                <p>Битва идёт до последнего куриного пера!</p>
+            </div>
+            <button id="startButton" class="game-button">НАЧАТЬ БИТВУ</button>
+        </div>
+
+        <div id="gameScreen" class="screen">
+            <div id="gameHeader">
+                <div id="blackBossStatus" class="boss-status">
+                    <span>Тёмный Босс: <span id="blackHealth">100</span>%</span>
+                    <div class="health-bar">
+                        <div class="health-fill" id="blackHealthBar"></div>
+                    </div>
+                </div>
+                <div id="whiteBossStatus" class="boss-status">
+                    <span>Светлый Босс: <span id="whiteHealth">100</span>%</span>
+                    <div class="health-bar">
+                        <div class="health-fill" id="whiteHealthBar"></div>
+                    </div>
+                </div>
+            </div>
+            <canvas id="gameCanvas" width="1024" height="600"></canvas>
+        </div>
+
+        <div id="gameOverScreen" class="screen">
+            <h1>БИТВА ЗАВЕРШЕНА!</h1>
+            <div id="winnerMessage" class="winner-message"></div>
+            <button id="restartButton" class="game-button">НОВАЯ БИТВА</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
